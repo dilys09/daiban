@@ -73,6 +73,24 @@
   <img src="DesignRefs/logo-dark-b-ink-sage.jpg" alt="墨青 Dock 图标" width="96" />
 </p>
 
+主窗口是磨砂玻璃四象限；贴边浮层收起时只露出糯糯图标，悬停先看最紧要的三件事。首次打开会请你先写一件最想做的事；点开条目可改截止日期和备注。
+
+<p align="center">
+  <img src="DesignRefs/panel-desktop.jpg" alt="主窗口四象限" width="720" />
+</p>
+
+<p align="center">
+  <img src="DesignRefs/overlay-edge.jpg" alt="桌面贴边浮层" width="352" />
+  &nbsp;&nbsp;
+  <img src="DesignRefs/overlay-hover.jpg" alt="悬停查看最紧要的三件事" width="352" />
+</p>
+
+<p align="center">
+  <img src="DesignRefs/empty-first-open.jpg" alt="首次打开" width="352" />
+  &nbsp;&nbsp;
+  <img src="DesignRefs/todo-detail.jpg" alt="待办详情" width="352" />
+</p>
+
 ---
 
 ## 如何编译与安装
