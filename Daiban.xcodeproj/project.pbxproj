@@ -1,0 +1,394 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		F31421F4BA9F4F389707D7DF /* DaibanApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 27C0E61054594E3081520E85 /* DaibanApp.swift */; };
+		6270ED429E064F7C94D0C530 /* AppController.swift in Sources */ = {isa = PBXBuildFile; fileRef = FC216F87630741BC8593902A /* AppController.swift */; };
+		02E2E0A18B814931A2E6C9AC /* LoginItem.swift in Sources */ = {isa = PBXBuildFile; fileRef = 79CBC37D3A404AF99328CA31 /* LoginItem.swift */; };
+		5766DD51B92540A181803D35 /* Models.swift in Sources */ = {isa = PBXBuildFile; fileRef = 59058F6939C04935BCA0AF6D /* Models.swift */; };
+		8CE453C00393405998BDF7B2 /* TodoStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = AC069F68FA27424BBFFBBE4C /* TodoStore.swift */; };
+		3613811FA2F3415397B45EED /* Theme.swift in Sources */ = {isa = PBXBuildFile; fileRef = 87152726066E418B8BE07046 /* Theme.swift */; };
+		100D32A51311453DA126CF48 /* NuonuoView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5C719099FD20401984DC879D /* NuonuoView.swift */; };
+		CF9AB7D1E9F04805BDE491BB /* OverlayController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2CA6DC31D6814579A279776F /* OverlayController.swift */; };
+		19C486E8CEC64AC7AA3FF0AC /* OverlayView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B01034CF0DB9454C939A2FE4 /* OverlayView.swift */; };
+		4570B785C44443D59D20928F /* MainWindowController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6FC0BD4FF0CE466D815DD6E4 /* MainWindowController.swift */; };
+		A67EF4BB5AED4BB6ADEFA3C2 /* MainWindowView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 891072AD73D642E4951CAE58 /* MainWindowView.swift */; };
+		D6569EC5AC50400DA5A04447 /* FirstLaunchView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8E5B278228AE4A639901E71C /* FirstLaunchView.swift */; };
+		118628A42BDD414EAE7A45B9 /* TodoDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 962D1622C166487C97AB00B6 /* TodoDetailView.swift */; };
+		13B9FDABCFC74D1EB111173A /* TodoRowView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 60B21FDFAB9A4A5B907F22EE /* TodoRowView.swift */; };
+		654A7EE24195460E9804E51A /* QuadrantView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 782D84BEE4174C7EADD909CB /* QuadrantView.swift */; };
+		A786245B9B9246BBAE6159F8 /* StatusItemController.swift in Sources */ = {isa = PBXBuildFile; fileRef = E5733168A34747DB8664EB03 /* StatusItemController.swift */; };
+		FE7F6E87878047ADA4006D8A /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 826D776896E143FEA0449C65 /* Assets.xcassets */; };
+		D5F9B02C3E8A4D2B8F4C17E3 /* AppIcon.icon in Resources */ = {isa = PBXBuildFile; fileRef = C4E8A91B2D7F4C1A9E3B06D2 /* AppIcon.icon */; };
+		E8F2B01C3E9A4D3B8F5C18E4 /* Localization.swift in Sources */ = {isa = PBXBuildFile; fileRef = C7E1A90B2D8F4C2A9E4B07D3 /* Localization.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		27C0E61054594E3081520E85 /* DaibanApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DaibanApp.swift; sourceTree = "<group>"; };
+		FC216F87630741BC8593902A /* AppController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppController.swift; sourceTree = "<group>"; };
+		79CBC37D3A404AF99328CA31 /* LoginItem.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LoginItem.swift; sourceTree = "<group>"; };
+		59058F6939C04935BCA0AF6D /* Models.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Models.swift; sourceTree = "<group>"; };
+		AC069F68FA27424BBFFBBE4C /* TodoStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TodoStore.swift; sourceTree = "<group>"; };
+		87152726066E418B8BE07046 /* Theme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Theme.swift; sourceTree = "<group>"; };
+		5C719099FD20401984DC879D /* NuonuoView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NuonuoView.swift; sourceTree = "<group>"; };
+		2CA6DC31D6814579A279776F /* OverlayController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OverlayController.swift; sourceTree = "<group>"; };
+		B01034CF0DB9454C939A2FE4 /* OverlayView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OverlayView.swift; sourceTree = "<group>"; };
+		6FC0BD4FF0CE466D815DD6E4 /* MainWindowController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MainWindowController.swift; sourceTree = "<group>"; };
+		891072AD73D642E4951CAE58 /* MainWindowView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MainWindowView.swift; sourceTree = "<group>"; };
+		8E5B278228AE4A639901E71C /* FirstLaunchView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FirstLaunchView.swift; sourceTree = "<group>"; };
+		962D1622C166487C97AB00B6 /* TodoDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TodoDetailView.swift; sourceTree = "<group>"; };
+		60B21FDFAB9A4A5B907F22EE /* TodoRowView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TodoRowView.swift; sourceTree = "<group>"; };
+		782D84BEE4174C7EADD909CB /* QuadrantView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QuadrantView.swift; sourceTree = "<group>"; };
+		E5733168A34747DB8664EB03 /* StatusItemController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StatusItemController.swift; sourceTree = "<group>"; };
+		30CC144273E74D749F7374C9 /* 待办.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "待办.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		826D776896E143FEA0449C65 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		C4E8A91B2D7F4C1A9E3B06D2 /* AppIcon.icon */ = {isa = PBXFileReference; lastKnownFileType = folder.iconcomposer.icon; path = AppIcon.icon; sourceTree = "<group>"; };
+		804FDC4DB31D42328847C1F1 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		61FCFC494D4D48F583BF3775 /* Daiban.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = Daiban.entitlements; sourceTree = "<group>"; };
+		C7E1A90B2D8F4C2A9E4B07D3 /* Localization.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Localization.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		B89694EC862B4691B45287CB /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		27904AB70DED4B4192D49E16 = {
+			isa = PBXGroup;
+			children = (
+				0E17E651E3BE4DE0853EADD1 /* Daiban */,
+				424EA0D0C2764343AD2377FC /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		424EA0D0C2764343AD2377FC /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				30CC144273E74D749F7374C9 /* 待办.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		0E17E651E3BE4DE0853EADD1 /* Daiban */ = {
+			isa = PBXGroup;
+			children = (
+				27C0E61054594E3081520E85 /* DaibanApp.swift */,
+				A3F37A8F72CE4C91930CC80B /* App */,
+				31F61D2090EB49D2817DEC71 /* Models */,
+				93B3C08D02734C929E928BBC /* Persistence */,
+				4DE9A99CC9AC474199744666 /* Theme */,
+				356B824FAA7E451F93B0E969 /* Overlay */,
+				BF6DAA68E8A4451C893F20DA /* MainWindow */,
+				44D8AB349AD64FD2975D7A5E /* Menu */,
+				826D776896E143FEA0449C65 /* Assets.xcassets */,
+				C4E8A91B2D7F4C1A9E3B06D2 /* AppIcon.icon */,
+				804FDC4DB31D42328847C1F1 /* Info.plist */,
+				61FCFC494D4D48F583BF3775 /* Daiban.entitlements */,
+			);
+			path = Daiban;
+			sourceTree = "<group>";
+		};
+		A3F37A8F72CE4C91930CC80B /* App */ = {
+			isa = PBXGroup;
+			children = (
+				FC216F87630741BC8593902A /* AppController.swift */,
+				79CBC37D3A404AF99328CA31 /* LoginItem.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		31F61D2090EB49D2817DEC71 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				59058F6939C04935BCA0AF6D /* Models.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		93B3C08D02734C929E928BBC /* Persistence */ = {
+			isa = PBXGroup;
+			children = (
+				AC069F68FA27424BBFFBBE4C /* TodoStore.swift */,
+			);
+			path = Persistence;
+			sourceTree = "<group>";
+		};
+		4DE9A99CC9AC474199744666 /* Theme */ = {
+			isa = PBXGroup;
+			children = (
+				87152726066E418B8BE07046 /* Theme.swift */,
+				C7E1A90B2D8F4C2A9E4B07D3 /* Localization.swift */,
+				5C719099FD20401984DC879D /* NuonuoView.swift */,
+			);
+			path = Theme;
+			sourceTree = "<group>";
+		};
+		356B824FAA7E451F93B0E969 /* Overlay */ = {
+			isa = PBXGroup;
+			children = (
+				2CA6DC31D6814579A279776F /* OverlayController.swift */,
+				B01034CF0DB9454C939A2FE4 /* OverlayView.swift */,
+			);
+			path = Overlay;
+			sourceTree = "<group>";
+		};
+		BF6DAA68E8A4451C893F20DA /* MainWindow */ = {
+			isa = PBXGroup;
+			children = (
+				6FC0BD4FF0CE466D815DD6E4 /* MainWindowController.swift */,
+				891072AD73D642E4951CAE58 /* MainWindowView.swift */,
+				8E5B278228AE4A639901E71C /* FirstLaunchView.swift */,
+				962D1622C166487C97AB00B6 /* TodoDetailView.swift */,
+				60B21FDFAB9A4A5B907F22EE /* TodoRowView.swift */,
+				782D84BEE4174C7EADD909CB /* QuadrantView.swift */,
+			);
+			path = MainWindow;
+			sourceTree = "<group>";
+		};
+		44D8AB349AD64FD2975D7A5E /* Menu */ = {
+			isa = PBXGroup;
+			children = (
+				E5733168A34747DB8664EB03 /* StatusItemController.swift */,
+			);
+			path = Menu;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		6B04C9EE9A564BE7BFA30F85 /* Daiban */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 92F82C734E9A424392ED07EB /* Build configuration list for PBXNativeTarget "Daiban" */;
+			buildPhases = (
+				C8F2568C014C47A7B090E73A /* Sources */,
+				B89694EC862B4691B45287CB /* Frameworks */,
+				AF32D5A5720146D8AEC4E451 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = Daiban;
+			productName = "待办";
+			productReference = 30CC144273E74D749F7374C9 /* 待办.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		705E8E5CE1454B24A20D3FA8 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1500;
+				LastUpgradeCheck = 1500;
+				TargetAttributes = {
+					6B04C9EE9A564BE7BFA30F85 = {
+						CreatedOnToolsVersion = 15.0;
+					};
+				};
+			};
+			buildConfigurationList = C97E441A252B4E9BA66A24B9 /* Build configuration list for PBXProject "Daiban" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = "zh-Hans";
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				"zh-Hans",
+				Base,
+			);
+			mainGroup = 27904AB70DED4B4192D49E16;
+			productRefGroup = 424EA0D0C2764343AD2377FC /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				6B04C9EE9A564BE7BFA30F85 /* Daiban */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		AF32D5A5720146D8AEC4E451 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				FE7F6E87878047ADA4006D8A /* Assets.xcassets in Resources */,
+				D5F9B02C3E8A4D2B8F4C17E3 /* AppIcon.icon in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		C8F2568C014C47A7B090E73A /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F31421F4BA9F4F389707D7DF /* DaibanApp.swift in Sources */,
+				6270ED429E064F7C94D0C530 /* AppController.swift in Sources */,
+				02E2E0A18B814931A2E6C9AC /* LoginItem.swift in Sources */,
+				5766DD51B92540A181803D35 /* Models.swift in Sources */,
+				8CE453C00393405998BDF7B2 /* TodoStore.swift in Sources */,
+				3613811FA2F3415397B45EED /* Theme.swift in Sources */,
+				E8F2B01C3E9A4D3B8F5C18E4 /* Localization.swift in Sources */,
+				100D32A51311453DA126CF48 /* NuonuoView.swift in Sources */,
+				CF9AB7D1E9F04805BDE491BB /* OverlayController.swift in Sources */,
+				19C486E8CEC64AC7AA3FF0AC /* OverlayView.swift in Sources */,
+				4570B785C44443D59D20928F /* MainWindowController.swift in Sources */,
+				A67EF4BB5AED4BB6ADEFA3C2 /* MainWindowView.swift in Sources */,
+				D6569EC5AC50400DA5A04447 /* FirstLaunchView.swift in Sources */,
+				118628A42BDD414EAE7A45B9 /* TodoDetailView.swift in Sources */,
+				13B9FDABCFC74D1EB111173A /* TodoRowView.swift in Sources */,
+				654A7EE24195460E9804E51A /* QuadrantView.swift in Sources */,
+				A786245B9B9246BBAE6159F8 /* StatusItemController.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		522A7A45F9624941A66CBD1B /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		29A3E800AD1E438EB9B4F86F /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = "";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		BCF9BC547E86468BB7A687C8 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = Daiban/Daiban.entitlements;
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Manual;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 6;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_APP_SANDBOX = NO;
+				ENABLE_HARDENED_RUNTIME = NO;
+				ENABLE_USER_SELECTED_FILES = disabled;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Daiban/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "待办";
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.productivity";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.krishna.daiban;
+				PRODUCT_MODULE_NAME = Daiban;
+				PRODUCT_NAME = "待办";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+
+			};
+			name = Debug;
+		};
+		951A0960825949758168C664 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = Daiban/Daiban.entitlements;
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Manual;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 6;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_APP_SANDBOX = NO;
+				ENABLE_HARDENED_RUNTIME = NO;
+				ENABLE_USER_SELECTED_FILES = disabled;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Daiban/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "待办";
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.productivity";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.krishna.daiban;
+				PRODUCT_MODULE_NAME = Daiban;
+				PRODUCT_NAME = "待办";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		C97E441A252B4E9BA66A24B9 /* Build configuration list for PBXProject "Daiban" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				522A7A45F9624941A66CBD1B /* Debug */,
+				29A3E800AD1E438EB9B4F86F /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		92F82C734E9A424392ED07EB /* Build configuration list for PBXNativeTarget "Daiban" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				BCF9BC547E86468BB7A687C8 /* Debug */,
+				951A0960825949758168C664 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 705E8E5CE1454B24A20D3FA8 /* Project object */;
+}

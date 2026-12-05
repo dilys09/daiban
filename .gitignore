@@ -1,0 +1,50 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Xcode
+xcuserdata/
+*.xcuserstate
+*.xccheckout
+*.xcscmblueprint
+*.moved-aside
+*.hmap
+*.ipa
+*.dSYM
+*.dSYM.zip
+DerivedData/
+build/
+.swiftpm/
+timeline.xctimeline
+playground.xcworkspace
+
+# Archives / install packages (local only)
+Archives/
+*.zip
+*.dmg
+*.pkg
+
+# Local app data / secrets — never publish
+state.json
+**/state.json
+*.pem
+*.p12
+*.mobileprovision
+.env
+.env.*
+secrets/
+*.key
+
+# Editor / tooling
+.idea/
+.vscode/
+*.swp
+*~
+.cursor/
+
+# Scratch
+tmp/
+temp/
+*.log
